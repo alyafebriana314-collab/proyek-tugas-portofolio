@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Alya Febriana</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Decorations -->
+    <div class="bg-decorations">
+        <div class="flower">🌸</div>
+        <div class="flower">🌺</div>
+        <div class="flower">🌷</div>
+        <div class="flower">🌼</div>
+        <div class="flower">🏵️</div>
+        <div class="flower">🌸</div>
+        <div class="love">💕</div>
+        <div class="love">💖</div>
+        <div class="love">💗</div>
+        <div class="love">💝</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#" onclick="showPage('home')">
+                <i class="bi bi-flower1 me-2"></i>Alya Febriana
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" onclick="showPage('home')" id="link-home">
+                            <i class="bi bi-house-heart me-1"></i>Beranda
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showPage('biodata')" id="link-biodata">
+                            <i class="bi bi-person-badge me-1"></i>Biodata
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showPage('tentang')" id="link-tentang">
+                            <i class="bi bi-info-circle me-1"></i>Tentang
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showPage('skills')" id="link-skills">
+                            <i class="bi bi-stars me-1"></i>Keahlian
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showPage('portfolio')" id="link-portfolio">
+                            <i class="bi bi-briefcase me-1"></i>Portofolio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showPage('kontak')" id="link-kontak">
+                            <i class="bi bi-chat-heart me-1"></i>Kontak
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page-section active">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <span class="hero-badge">✨ Selamat Datang di Portofolio Saya ✨</span>
+                <h1 class="hero-title">Halo, Saya<br>Alya Febriana</h1>
+                <p class="hero-subtitle">
+                    Seorang Web Developer & Desainer Grafis yang bersemangat menciptakan pengalaman digital yang menarik, fungsional, dan estetis.
+                </p>
+                
+                <!-- ============================================
+                     PLACEHOLDER FOTO PROFIL
+                     Ganti src dengan path foto Anda
+                     Contoh: src="images/foto-profil.jpg"
+                     ============================================ -->
+                <img src="foto.jpeg" 
+                     alt="Foto Profil Alya Febriana" 
+                     class="hero-photo"
+                     id="foto-profil">
+                
+                <div class="mt-4">
+                    <button class="btn btn-custom" onclick="showPage('biodata')">
+                        <i class="bi bi-person-heart me-2"></i>Lihat Biodata
+                    </button>
+                    <button class="btn btn-outline-custom" onclick="showPage('kontak')">
+                        <i class="bi bi-chat-heart me-2"></i>Hubungi Saya
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIODATA PAGE -->
+    <section id="biodata" class="page-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>🌸 Biodata Lengkap</h2>
+                <p>Informasi pribadi dan data diri saya</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="zoom-in">
+                    <div class="info-card">
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-person-fill me-2"></i>Nama Lengkap</div>
+                            <div class="biodata-value">: Alya Febriana</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-person-heart me-2"></i>Nama Panggilan</div>
+                            <div class="biodata-value">: Alya</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-geo-alt-fill me-2"></i>Tempat Lahir</div>
+                            <div class="biodata-value">: Pekalongan</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-calendar-event-fill me-2"></i>Tanggal Lahir</div>
+                            <div class="biodata-value">: 12 Februari 2007</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-gender-female me-2"></i>Jenis Kelamin</div>
+                            <div class="biodata-value">: Perempuan</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-droplet-fill me-2"></i>Golongan Darah</div>
+                            <div class="biodata-value">: O</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-house-heart-fill me-2"></i>Alamat</div>
+                            <div class="biodata-value">: Perum GTA, Jl. Melati No. 17, Rt 09 Rw 04, Pekalongan</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-envelope-fill me-2"></i>Email</div>
+                            <div class="biodata-value">: alyafebriana314@gmail.com</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-telephone-fill me-2"></i>No. Telepon</div>
+                            <div class="biodata-value">: +62 822-9795-8514</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-mortarboard-fill me-2"></i>Pendidikan</div>
+                            <div class="biodata-value">: S1 Sistem Informasi, Institut Widya Pratama</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-briefcase-fill me-2"></i>Pekerjaan</div>
+                            <div class="biodata-value">: Karyawan Toko</div>
+                        </div>
+                        <div class="biodata-item">
+                            <div class="biodata-label"><i class="bi bi-heart-fill me-2"></i>Hobi</div>
+                            <div class="biodata-value">: Menyanyi, Membaca, Traveling, dan Memasak</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG PAGE -->
+    <section id="tentang" class="page-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>💖 Tentang Saya</h2>
+                <p>Mengenal lebih dekat siapa saya</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="info-card text-center">
+                        <i class="bi bi-code-slash d-block"></i>
+                        <h5>Web Developer</h5>
+                        <p>Berpengalaman dalam membangun website modern dan responsif menggunakan teknologi terkini seperti HTML, CSS, JavaScript, dan Bootstrap.</p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="info-card text-center">
+                        <i class="bi bi-palette-fill d-block"></i>
+                        <h5>Desainer Grafis</h5>
+                        <p>Mahir merancang visual yang menarik menggunakan tools seperti Canva, Figma, dan Adobe Photoshop untuk kebutuhan digital dan cetak.</p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="info-card text-center">
+                        <i class="bi bi-lightbulb-fill d-block"></i>
+                        <h5>Kreatif & Inovatif</h5>
+                        <p>Selalu mencari cara baru untuk menyelesaikan masalah dan menciptakan solusi yang unik, efisien, dan berdampak positif.</p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="info-card text-center">
+                        <i class="bi bi-people-fill d-block"></i>
+                        <h5>Team Player</h5>
+                        <p>Mampu bekerja sama dalam tim dengan komunikasi yang baik, saling mendukung, dan berkontribusi untuk mencapai tujuan bersama.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS PAGE -->
+    <section id="skills" class="page-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>✨ Keahlian Saya</h2>
+                <p>Kemampuan dan skill yang saya miliki</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-filetype-html me-2"></i>HTML & CSS</span>
+                                <span>50%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-filetype-js me-2"></i>JavaScript</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-bootstrap-fill me-2"></i>Bootstrap 5</span>
+                                <span>76%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 76%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-palette me-2"></i>UI/UX Design</span>
+                                <span>50%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-database-fill me-2"></i>Database (MySQL)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span><i class="bi bi-git me-2"></i>Git & GitHub</span>
+                                <span>49%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 49%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO PAGE -->
+    <section id="portfolio" class="page-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>🎨 Portofolio Saya</h2>
+                <p>Beberapa karya dan proyek yang telah saya kerjakan</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card portfolio-card">
+                        <!-- PLACEHOLDER FOTO PORTFOLIO 1 -->
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&auto=format&fit=crop&q=60" 
+                             class="card-img-top" 
+                             alt="Website E-Commerce"
+                             id="portfolio-1">
+                        <div class="card-body">
+                            <h5 class="card-title">Membuat halaman web dengan HTML dan CSSS</h5>
+                            <p class="card-text text-muted small">Membangun platform belanja online dengan fitur keranjang dan integrasi pembayaran.</p>
+                            <button class="btn btn-custom btn-sm">Lihat Detail</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card portfolio-card">
+                        <!-- PLACEHOLDER FOTO PORTFOLIO 2 -->
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format&fit=crop&q=60" 
+                             class="card-img-top" 
+                             alt="Dashboard Analytics"
+                             id="portfolio-2">
+                        <div class="card-body">
+                            <h5 class="card-title">Membuat halaman web  tentang klinik kesehatan dengan index HTML</h5>
+                            <p class="card-text text-muted small">Desain dashboard interaktif untuk visualisasi data penjualan real-time.</p>
+                            <button class="btn btn-custom btn-sm">Lihat Detail</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card portfolio-card">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK PAGE -->
+    <section id="kontak" class="page-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>💌 Hubungi Saya</h2>
+                <p>Tertarik bekerja sama? Jangan ragu untuk menghubungi saya!</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info">
+                        <i class="bi bi-envelope-fill d-block"></i>
+                        <h5>Email</h5>
+                        <p class="text-muted">alyafebriana314@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-info">
+                        <i class="bi bi-telephone-fill d-block"></i>
+                        <h5>Telepon</h5>
+                        <p class="text-muted">+62 822-9795-8514</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-info">
+                        <i class="bi bi-geo-alt-fill d-block"></i>
+                        <h5>Lokasi</h5>
+                        <p class="text-muted">Pekalongan, Jawa Tengah</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="zoom-in">
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Alya Febriana. Dibuat dengan <i class="bi bi-heart-fill" style="color: #ff80ab;"></i> dan Bootstrap 5 🌸</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        // Initialize AOS Animation
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 50
+        });
+
+        // Page Navigation Function
+        function showPage(pageName) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Remove active class from all nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(pageName).classList.add('active');
+            
+            // Add active class to current nav link
+            document.getElementById('link-' + pageName).classList.add('active');
+
+            // Close mobile menu if open
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            if (navbarCollapse.classList.contains('show')) {
+                new bootstrap.Collapse(navbarCollapse).hide();
+            }
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Re-trigger AOS animations
+            setTimeout(() => {
+                AOS.refresh();
+            }, 100);
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            showPage('home');
+        });
+    </script>
+</body>
+</html>
